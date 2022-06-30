@@ -1,4 +1,4 @@
-<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="2%"> Make sure your PI has created the corresponding Lab, otherwise refer your PI to [iLab registration for new GU PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-external-PI)
+<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="2%"> Make sure your PI has created the corresponding Lab, otherwise refer your PI to [iLab registration for new GU PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-gu-PI)
 
 1.	Go to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
 
