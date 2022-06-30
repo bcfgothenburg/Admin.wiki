@@ -1,5 +1,3 @@
-# New GU PI registration
-
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="2%"> If the funds to be used are **NOT** from GU, please register as external user and follow the instructions under [New external PI](#new-external-pi)
 
 1.	Go to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
