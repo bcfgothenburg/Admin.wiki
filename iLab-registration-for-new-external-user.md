@@ -45,3 +45,6 @@
 6.	Once your account has been approved you will be notified. 
 
      After this you can submit a [service request](https://github.com/bcfgothenburg/Admin/wiki/Home/)
+
+***
+**[Go to homepage](https://github.com/bcfgothenburg/Admin/wiki)**
