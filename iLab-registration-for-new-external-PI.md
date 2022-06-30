@@ -7,7 +7,7 @@
       <details>
        <summary><i>Click here to display/hide image</i></summary>
        <hr>
-       <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_5.png"  width="40%">
+       <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_5.png">
        <hr>
       </details>
 
