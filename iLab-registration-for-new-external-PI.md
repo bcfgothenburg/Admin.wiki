@@ -65,3 +65,5 @@
     * Submit a [service request](https://github.com/bcfgothenburg/Admin/wiki/Home) 
     * Ask new users to register to your Lab
 
+***
+**[Go to homepage](https://github.com/bcfgothenburg/Admin/wiki)**
