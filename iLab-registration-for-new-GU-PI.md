@@ -1,11 +1,11 @@
-<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="2%"> If the funds to be used are **NOT** from GU, please register as external user and follow the instructions under [New external PI](#new-external-pi)
+<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="2%"> If the funds to be used are **NOT** from GU, please register as external user and follow the instructions under [ilab registration for new external PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-external-PI)
 
 1.	Go to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
 
 2.	Hover over ``Register`` 
     * Click ``Register using University of Gothenburg credentials``
       <details>
-       <summary><font color="SteelBlue"><i>Click here to display/hide image</i></font></summary>
+       <summary><i>Click here to display/hide image</i></summary>
        <hr>
        <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_1.png">
        <hr>
@@ -33,7 +33,7 @@
     * Fill in 
     * Click ``Register`` 
       <details>
-       <summary><font color="SteelBlue"><i>Click here to display/hide image</i></font></summary>
+       <summary><i>Click here to display/hide image</i></summary>
        <hr>
        <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_4.png">
        <hr>
@@ -43,5 +43,5 @@
 
      After this you can:
 
-    * Submit a project request 
+    * Submit a [service request](https://github.com/bcfgothenburg/Admin/wiki/Home) 
     * Ask new users to register to your Lab
