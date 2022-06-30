@@ -21,3 +21,6 @@
         </details>
 
 4. Fill in the form and ``submit``
+
+***
+**[Go to homepage](https://github.com/bcfgothenburg/Admin/wiki)**
