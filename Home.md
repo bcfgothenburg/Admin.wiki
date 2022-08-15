@@ -2,11 +2,12 @@
 
   > _NOTE: Before requesting a service the PI must be registered in iLab._
 
-Service request:
+SERVICE REQUEST
+
 * [iLab project request](https://github.com/bcfgothenburg/Admin/wiki/iLab-project-request)
 * [iLab training request](https://github.com/bcfgothenburg/Admin/wiki/iLab-training-request)
 
-For first time users:
+NEW USER REGISTRATION:
 
 * [iLab registration for new GU PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-GU-PI)
 * [iLab registration for new GU user](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-GU-user)
