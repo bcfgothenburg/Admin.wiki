@@ -1,4 +1,4 @@
-> _NOTE: Before requesting a service the PI must be [registered](https://github.com/bcfgothenburg/Admin/wiki/Home) in iLab._
+> _NOTE: Before requesting a service the PI must be registered in iLab. See [instructions in this link](https://github.com/bcfgothenburg/Admin/wiki/Home)._
 
 1. Login to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
 
