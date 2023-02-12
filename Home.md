@@ -4,7 +4,8 @@
 
 SERVICE REQUEST
 
-* [iLab project request](https://github.com/bcfgothenburg/Admin/wiki/iLab-project-request)
+* [iLab sequencing request](https://github.com/bcfgothenburg/Admin/wiki/iLab-sequencing-request)
+* [iLab bioinformatics/statistics support request](https://github.com/bcfgothenburg/Admin/wiki/iLab-project-request)
 * [iLab training request](https://github.com/bcfgothenburg/Admin/wiki/iLab-training-request)
 
 NEW USER REGISTRATION:
