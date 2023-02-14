@@ -2,10 +2,11 @@
 
   > _NOTE: Before requesting a service the PI must be registered in iLab._
 
-SERVICE REQUEST
+SERVICE REQUEST:
 
-* [iLab sequencing request](https://github.com/bcfgothenburg/Admin/wiki/iLab-sequencing-request)
+* [iLab sequencing service request](https://github.com/bcfgothenburg/Admin/wiki/iLab-sequencing-request)
 * [iLab bioinformatics/statistics support request](https://github.com/bcfgothenburg/Admin/wiki/iLab-project-request)
+* [iLab workshop registration](https://github.com/bcfgothenburg/Admin/wiki/iLab-workshop-registration)
 * [iLab training request](https://github.com/bcfgothenburg/Admin/wiki/iLab-training-request)
 
 NEW USER REGISTRATION:
