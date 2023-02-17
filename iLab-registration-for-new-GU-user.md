@@ -25,7 +25,7 @@
     <details>
      <summary><i>Click here to display/hide image</i></summary>
      <hr>
-     <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_14.png" width="30%">
+     <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_14.png" width="40%">
      <hr>
     </details>
 
@@ -36,7 +36,7 @@
       <details>
        <summary><i>Click here to display/hide image</i></summary>
        <hr>
-       <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_15.png" width="40%">
+       <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_15.png" width="50%">
        <hr>
       </details>
 
