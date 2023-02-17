@@ -8,7 +8,7 @@
       <details>
        <summary><i>Click here to display/hide image</i></summary>
        <hr>
-       <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_16.png">
+       <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/bdc_ilab.png">
        <hr>
        </details>
 
