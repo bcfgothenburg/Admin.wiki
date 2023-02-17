@@ -25,7 +25,7 @@
         <details>
          <summary><i>Click here to display/hide image</i></summary>
          <hr>
-         <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_3.png" width="30%">
+         <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_3.png" width="40%">
          <hr>
         </details>
 
