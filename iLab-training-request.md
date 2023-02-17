@@ -1,4 +1,5 @@
-> _NOTE: Before requesting a service the PI must be [registered](https://github.com/bcfgothenburg/Admin/wiki/Home) in iLab._
+<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> _Before requesting a service the PI must be registered in iLab. See [instructions in this link](https://github.com/bcfgothenburg/Admin/wiki/Home)._
+---
 
 1. Login to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
 
@@ -12,15 +13,12 @@
 
 3. Under the ``Request Services`` tab
      * For established workshops
-         * Click ``Workshop registration``
-         * Click the ``request service`` for the workshop you want to apply for
-     * For tailored training (lectures, demos, workshops)
          * Click ``General services``
-         * Click the ``request service`` under ``Training request``
+         * Click the ``request service`` button for ``Training on demand request``
        <details>
           <summary><i>Click here to display/hide image</i></summary>
           <hr>
-          <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_training_request.png">
+          <img src="https://github.com/bcfgothenburg/Images/blob/master/training_request_ilab.png">
           <hr>
         </details>
 
