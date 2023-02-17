@@ -1,4 +1,4 @@
-<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> _Before requesting a service the PI must be registered in iLab. <br> See [instructions in this link](https://github.com/bcfgothenburg/Admin/wiki/Home)._
+<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> _Before requesting a service the PI must be registered in iLab. See [instructions in this link](https://github.com/bcfgothenburg/Admin/wiki/Home)._
 ---
 
 
