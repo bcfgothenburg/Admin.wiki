@@ -10,6 +10,7 @@
 
 ### SERVICES REQUEST:
 
+* [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
 * [iLab sequencing service request](https://github.com/bcfgothenburg/Admin/wiki/iLab-sequencing-request)
 * [iLab bioinformatics/statistics support request](https://github.com/bcfgothenburg/Admin/wiki/iLab-bioinformatics-statistics-support-request)
 * [iLab workshop registration](https://github.com/bcfgothenburg/Admin/wiki/iLab-workshop-registration)
