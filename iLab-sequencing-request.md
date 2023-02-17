@@ -13,16 +13,20 @@
        </details>
 
 3. Under the ``Request Services`` tab
-     * Click ``General services``
-     * Click the ``request service`` under ``Sequencing support``
+     * Click ``NGS sequencing``
+     * Click the ``request service`` button for any of the different NGS sequencing services you want to request
         <details>
           <summary><i>Click here to display/hide image</i></summary>
           <hr>
-          <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_project_request.png">
+          <img src="https://github.com/bcfgothenburg/Images/blob/master/nsg_sequencing_request_ilab.png">
           <hr>
         </details>
 
 4. Fill in the form and ``submit``
+
+---
+If you need help, email to bioinformatics@gu.se
+
 
 ***
 **[Go to homepage](https://github.com/bcfgothenburg/Admin/wiki)**
