@@ -24,5 +24,10 @@
 
 4. Fill in the form and ``submit``
 
+---
+If you need help, email to bioinformatics@gu.se
+
+
+
 ***
 **[Go to homepage](https://github.com/bcfgothenburg/Admin/wiki)**
