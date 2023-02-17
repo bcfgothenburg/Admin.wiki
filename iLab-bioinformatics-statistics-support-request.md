@@ -1,4 +1,5 @@
-> _NOTE: Before requesting a service the PI must be registered in iLab. See [instructions in this link](https://github.com/bcfgothenburg/Admin/wiki/Home)._
+<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> _Before requesting a service the PI must be registered in iLab. See [instructions in this link](https://github.com/bcfgothenburg/Admin/wiki/Home)._
+---
 
 1. Login to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
 
@@ -12,15 +13,20 @@
 
 3. Under the ``Request Services`` tab
      * Click ``General services``
-     * Click the ``request service`` under ``Project support``
+     * Click the ``request service`` button for ``Research project support``
         <details>
           <summary><i>Click here to display/hide image</i></summary>
           <hr>
-          <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/ilab_project_request.png">
+          <img src="https://github.com/bcfgothenburg/Images/blob/master/project_request_ilab.png">
           <hr>
         </details>
 
 4. Fill in the form and ``submit``
+
+---
+If you need help, email to bioinformatics@gu.se
+
+
 
 ***
 **[Go to homepage](https://github.com/bcfgothenburg/Admin/wiki)**
