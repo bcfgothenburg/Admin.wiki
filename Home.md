@@ -16,7 +16,7 @@
 * [iLab workshop registration](https://github.com/bcfgothenburg/Admin/wiki/iLab-workshop-registration)
 * [iLab training request](https://github.com/bcfgothenburg/Admin/wiki/iLab-training-request)
 
-<img src="https://github.com/bcfgothenburg/Images/blob/master/ilab_github.png" width="25%">
+<img src="https://github.com/bcfgothenburg/Images/blob/master/ilab_github.png" width="35%">
 
 ### NEW USER REGISTRATION:
 
