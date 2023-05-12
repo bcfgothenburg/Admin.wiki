@@ -24,6 +24,11 @@
 * [iLab registration for new external PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-external-PI)
 * [iLab registration for new external user](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-external-user)
 
+### HOWTO's
+
+* [How to add a new request form to an existing project](https://github.com/bcfgothenburg/Admin/wiki/HowTo:-Add-new-request-form-to-an-existing-project)
+
+
 ---
 If you need help, email to bioinformatics@gu.se
 
