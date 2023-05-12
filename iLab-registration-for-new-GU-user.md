@@ -44,5 +44,9 @@
 
      After this you can submit a [service request](https://github.com/bcfgothenburg/Admin/wiki/Home/)
 
+---
+If you need help, email to bioinformatics@gu.se
+
+
 ***
 **[Go to homepage](https://github.com/bcfgothenburg/Admin/wiki)**
