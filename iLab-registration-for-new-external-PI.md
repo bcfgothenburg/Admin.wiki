@@ -65,5 +65,9 @@
     * Submit a [service request](https://github.com/bcfgothenburg/Admin/wiki/Home) 
     * Ask new users to register to your Lab
 
+---
+If you need help, email to bioinformatics@gu.se
+
+
 ***
 **[Go to homepage](https://github.com/bcfgothenburg/Admin/wiki)**
