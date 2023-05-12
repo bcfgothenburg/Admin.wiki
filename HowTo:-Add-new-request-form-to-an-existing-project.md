@@ -25,6 +25,7 @@
         </details>
 
 4. Fill in the form and ``submit``
+5. Repeat as many times as **NGS access service** requests you have
 
 
 
