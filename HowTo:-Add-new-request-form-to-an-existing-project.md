@@ -29,7 +29,7 @@
         <details>
           <summary><i>Click here to display/hide image</i></summary>
           <hr>
-          <img src="https://github.com/bcfgothenburg/Images/blob/master/access_user_ilab_form_2.png">
+          <img src="https://github.com/bcfgothenburg/Images/blob/master/access_user_ilab_form_ex.png">
         </details>
 
 
