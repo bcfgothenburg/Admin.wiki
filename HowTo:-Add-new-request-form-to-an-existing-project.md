@@ -26,6 +26,13 @@
 
 4. Fill in the form and ``submit``
 5. Repeat as many times as **NGS access service** requests you have
+        <details>
+          <summary><i>Click here to display/hide image</i></summary>
+          <hr>
+          <img src="https://github.com/bcfgothenburg/Images/blob/master/access_user_ilab_form_2.png">
+        </details>
+
+
 
 
 
