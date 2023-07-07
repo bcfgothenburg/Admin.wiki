@@ -8,7 +8,7 @@
 
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> _Before requesting a service the PI must be registered in iLab_
 
-### SERVICES REQUEST:
+### SERVICE REQUESTS:
 
 * [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
 * [iLab sequencing service request](https://github.com/bcfgothenburg/Admin/wiki/iLab-sequencing-request)
@@ -28,6 +28,8 @@
 
 * [How to add a new request form to an existing project](https://github.com/bcfgothenburg/Admin/wiki/HowTo:-Add-new-request-form-to-an-existing-project)
 
+### DOCUMENTS
+* [Template_access_user.xlsm](https://github.com/bcfgothenburg/Images/blob/master/Template_access_user.xlsm)
 
 ---
 If you need help, email to bioinformatics@gu.se
