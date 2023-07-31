@@ -19,8 +19,13 @@
 
 ### NEW USER REGISTRATION:
 
+If your funds are allocated at GU (having a GU-beställar id) follow these instructions:
+
 * [iLab registration for new GU PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-GU-PI)
 * [iLab registration for new GU user](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-GU-user)
+
+If your funds are allocated outside GU (e.g. another institution such as SU, VGR, another university or a company),  follow these instructions, even though you are a GU employee:
+
 * [iLab registration for new external PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-external-PI)
 * [iLab registration for new external user](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-external-user)
 
