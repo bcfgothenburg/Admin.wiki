@@ -1,4 +1,9 @@
-<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> Make sure your PI has created the corresponding Lab, otherwise refer your PI to [iLab registration for new GU PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-gu-PI)
+<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> Make sure your PI has created the corresponding Lab, otherwise refer your PI to [iLab registration for new GU PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-gu-PI). 
+
+<img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> Remember that these instructions must be followed only if your funds are allocated at GU (having a GU-beställar id):
+
+---
+
 
 1.	Go to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
 
