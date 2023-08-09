@@ -34,8 +34,8 @@ If your funds are allocated outside GU (e.g. another institution such as SU, VGR
 * [How to add a new request form to an existing project](https://github.com/bcfgothenburg/Admin/wiki/HowTo:-Add-new-request-form-to-an-existing-project)
 
 ### DOCUMENTS
+* [Template_access_user.xlsxm](https://github.com/bcfgothenburg/Images/blob/master/Template_access_user_Macros_v0.1.xlsm)
 * [Template_access_user.xlsx](https://github.com/bcfgothenburg/Images/blob/master/Template_access_user_noMacros_v0.1.xlsx)
-
 ---
 If you need help, email to bioinformatics@gu.se
 
