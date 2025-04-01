@@ -1,6 +1,6 @@
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> If the funds to be used **are from GU**, please register as GU user and follow the instructions under [iLab registration for new GU PI](https://github.com/bcfgothenburg/Admin/wiki/iLab-registration-for-new-gu-PI)
 
-1.	Go to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
+1.	Go to our [iLab page](https://gothenburg.corefacilities.org/account/login)
 
 2. 	Hover over ``Register``
     * Click ``Register for an iLab account``
