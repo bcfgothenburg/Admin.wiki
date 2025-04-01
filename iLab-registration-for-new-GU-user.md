@@ -5,7 +5,7 @@
 ---
 
 
-1.	Go to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
+1.	Go to our [iLab page](https://gothenburg.corefacilities.org/account/login)
 
 2.	Hover over ``Register`` 
     * Click ``Register using University of Gothenburg credentials``
