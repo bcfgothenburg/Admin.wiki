@@ -2,7 +2,7 @@
 ---
 
 
-1. Login to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
+1. Login to our [iLab page](https://gothenburg.corefacilities.org/account/login)
 
 2. Select ``Bioinformatics and Data Centre``
       <details>
