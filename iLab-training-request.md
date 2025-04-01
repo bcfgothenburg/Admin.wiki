@@ -1,7 +1,7 @@
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/exclamation.png" width="3%"> _Before requesting a service you and your PI must be registered in iLab. See [instructions in this link](https://github.com/bcfgothenburg/Admin/wiki/Home)._
 ---
 
-1. Login to our [iLab page](https://gothenburg.corefacilities.org/Service_center/show_external/3649)
+1. Login to our [iLab page](https://gothenburg.corefacilities.org/account/login)
 
 2. Select ``Bioinformatics and Data Centre``
       <details>
